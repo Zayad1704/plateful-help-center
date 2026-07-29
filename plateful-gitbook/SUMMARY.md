@@ -1,6 +1,6 @@
 # Table of contents
 
-* [Plateful Help Center](README.md)
+* [Plateful Help Center](../)
 * [Start Here](start-here.md)
 * [FAQ](faq.md)
 
@@ -34,5 +34,5 @@
 
 ## About the project
 
-* [Presentation & Demo Guide](project/presentation-demo-guide.md)
+* [Presentation & Demo Guide](/broken/pages/EIGQWWc7hd2Ke96nDi9M)
 * [Project Report](project/project-report.md)
